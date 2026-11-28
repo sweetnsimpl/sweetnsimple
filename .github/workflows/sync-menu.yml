@@ -21,7 +21,7 @@ jobs:
         with:
           persist-credentials: true
 
-      - name: Download published menu CSV
+      - name: Download and merge Google Sheets menu with photo catalogue
         env:
           MENU_URL: "https://docs.google.com/spreadsheets/d/e/2PACX-1vTCISu6IfbMr63ArbHdTTUhD-DWwiM7VRp9VSdUPFKmfzxjzaPqWq4JOVXiDfbEtDKeigcJpf3wQPH_/pub?gid=1515176514&single=true&output=csv"
         run: |
@@ -29,16 +29,46 @@ jobs:
           curl --fail --location --retry 3 --connect-timeout 15 --max-time 90 --silent --show-error "$MENU_URL" -o /tmp/sweet-menu.csv
           python3 - <<'PY'
           import csv
+
+          fields = ['name','category','description','price','image','badge','available']
           with open('/tmp/sweet-menu.csv', newline='', encoding='utf-8-sig') as f:
-              r = csv.DictReader(f)
-              headers = set(r.fieldnames or [])
-              required = {'name','category','description','price','image','badge','available'}
-              assert required.issubset(headers), f'Unexpected CSV columns: {headers}'
-              rows = list(r)
-              assert rows and any(x.get('name','').strip() for x in rows), 'No products in menu'
-              print(f'Validated {len(rows)} rows from published Google Sheet')
+              reader = csv.DictReader(f)
+              headers = set(reader.fieldnames or [])
+              assert set(fields).issubset(headers), f'Unexpected CSV columns: {headers}'
+              sheet_rows = list(reader)
+              assert sheet_rows and any(x.get('name','').strip() for x in sheet_rows), 'No products in menu'
+
+          with open('menu-overrides.csv', newline='', encoding='utf-8-sig') as f:
+              overrides = list(csv.DictReader(f))
+
+          by_name = {x.get('name','').strip().casefold(): x for x in overrides}
+          for row in sheet_rows:
+              key = row.get('name','').strip().casefold()
+              override = by_name.get(key)
+              if not override:
+                  continue
+              if override.get('category','').strip():
+                  row['category'] = override['category'].strip()
+              if not row.get('image','').strip() and override.get('image','').strip():
+                  row['image'] = override['image'].strip()
+              for field in ('description','price','badge','available'):
+                  if not row.get(field,'').strip() and override.get(field,'').strip():
+                      row[field] = override[field].strip()
+
+          existing = {x.get('name','').strip().casefold() for x in sheet_rows}
+          for override in overrides:
+              key = override.get('name','').strip().casefold()
+              if key and key not in existing:
+                  sheet_rows.append({field: override.get(field,'').strip() for field in fields})
+                  existing.add(key)
+
+          with open('/tmp/merged-menu.csv', 'w', newline='', encoding='utf-8') as f:
+              writer = csv.DictWriter(f, fieldnames=fields)
+              writer.writeheader()
+              writer.writerows(sheet_rows)
+          print(f'Merged {len(sheet_rows)} products including curated photo mappings')
           PY
-          cp /tmp/sweet-menu.csv menu-template.csv
+          cp /tmp/merged-menu.csv menu-template.csv
 
       - name: Commit menu only when changed
         run: |
@@ -49,5 +79,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add menu-template.csv
-          git commit -m "Sync product catalogue from published Google Sheet"
+          git commit -m "Sync product catalogue and curated photo mappings"
           git push

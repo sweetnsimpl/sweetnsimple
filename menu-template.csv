@@ -2,7 +2,7 @@ name,category,description,price,image,badge,available
 Personalised Name Chocolate Bar,Chocolate Bars,Custom name or message on a handmade chocolate bar,₹250,sprite:3,Personalised,Yes
 Classic Assorted Chocolate Box,Assorted Chocolates,Assorted handmade chocolates in a gifting box,₹499,sprite:6,Bestseller,Yes
 Premium Celebration Hamper,Gift Hampers,Customised chocolate hamper for birthdays and occasions,₹799,sprite:11,Gift idea,Yes
-Fudgy Chocolate Brownies,Brownies,"Rich chocolate brownies, baked fresh to order",₹350,,Freshly made,Yes
+Fudgy Chocolate Brownies,Brownies,"Rich chocolate brownies, baked fresh to order",₹350,sprite:13,Freshly made,Yes
 Wedding Chocolate Favours,Occasion Gifts,Personalised chocolate favours for wedding guests,₹299,sprite:0,Custom order,Yes
 Nikah Tabarruk Chocolates,Occasion Gifts,Custom chocolate gifts for Nikah celebrations,₹299,sprite:18,Special occasions,Yes
 Birthday Chocolate Gift Box,Personalised Chocolate Slabs,Personalised chocolate selection for birthdays,₹599,sprite:10,Birthday favourite,Yes
@@ -19,4 +19,3 @@ Nutty Chocolate Gift Box,Gift Hampers,A gift box filled with nut-topped chocolat
 Chocolate-Dipped Biscuit Treat,Chocolate-Dipped Treats,A biscuit dipped and decorated with chocolate,Price on request,sprite:16,Handmade,Yes
 Assorted Decorated Chocolate Box,Assorted Chocolates,An assorted box of hand-decorated chocolates,Price on request,sprite:17,Assorted,Yes
 Premium Praline Box,Assorted Chocolates,A premium selection of decorated chocolate pralines,Price on request,sprite:19,Premium,Yes
-Personalised Eid Chocolate Box,Eid & Festive Gifts,A celebration box of assorted chocolates personalised with a name or festive message,Price on request,sprite:13,Festive favourite,Yes

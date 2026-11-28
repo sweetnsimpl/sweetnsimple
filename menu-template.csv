@@ -1,9 +1,21 @@
 name,category,description,price,image,badge,available
-Personalised Name Chocolate Bar,Chocolate Bars,Custom name or message on a handmade chocolate bar,₹250,,Personalised,Yes
-Classic Assorted Chocolate Box,Gift Hampers,Assorted handmade chocolates in a gifting box,₹499,,Bestseller,Yes
-Premium Celebration Hamper,Gift Hampers,Customised chocolate hamper for birthdays and occasions,₹799,,Gift idea,Yes
-Fudgy Chocolate Brownies,Brownies,"Rich chocolate brownies, baked fresh to order",₹350,,Freshly made,Yes
-Wedding Chocolate Favours,Occasion Gifts,Personalised chocolate favours for wedding guests,₹299,,Custom order,Yes
-Nikah Tabarruk Chocolates,Occasion Gifts,Custom chocolate gifts for Nikah celebrations,₹299,,Special occasions,Yes
-Birthday Chocolate Gift Box,Gift Hampers,Personalised chocolate selection for birthdays,₹599,,Birthday favourite,Yes
-Chocolate Thank You Cards,Chocolate Bars,Custom chocolate card giveaways for events,₹250,,Personalised,Yes
+Personalised Name Chocolate Bar,Chocolate Bars,Custom name or message on a handmade chocolate bar,₹250,sprite:3,Personalised,Yes
+Classic Assorted Chocolate Box,Assorted Chocolates,Assorted handmade chocolates in a gifting box,₹499,sprite:6,Bestseller,Yes
+Premium Celebration Hamper,Gift Hampers,Customised chocolate hamper for birthdays and occasions,₹799,sprite:11,Gift idea,Yes
+Fudgy Chocolate Brownies,Brownies,"Rich chocolate brownies, baked fresh to order",₹350,sprite:13,Freshly made,Yes
+Wedding Chocolate Favours,Occasion Gifts,Personalised chocolate favours for wedding guests,₹299,sprite:0,Custom order,Yes
+Nikah Tabarruk Chocolates,Occasion Gifts,Custom chocolate gifts for Nikah celebrations,₹299,sprite:18,Special occasions,Yes
+Birthday Chocolate Gift Box,Personalised Chocolate Slabs,Personalised chocolate selection for birthdays,₹599,sprite:10,Birthday favourite,Yes
+Chocolate Thank You Cards,Handmade Cards & Keepsakes,Custom chocolate card giveaways for events,₹250,sprite:2,Personalised,Yes
+Decorative Drizzle Chocolate Bars,Chocolate Bars,Handcrafted chocolate bars finished with colourful drizzle,Price on request,sprite:1,Handmade,Yes
+Birthday Chocolate Slab,Personalised Chocolate Slabs,A personalised celebration slab with a name and birthday message,Price on request,sprite:4,Birthday favourite,Yes
+Heart-Shaped Chocolate Box,Assorted Chocolates,A selection of heart-shaped chocolates in assorted flavours,Price on request,sprite:5,Gift favourite,Yes
+Floral Chocolate Gift Hamper,Gift Hampers,A thoughtful gift hamper with floral presentation and handmade treats,Price on request,sprite:7,Gift idea,Yes
+Hazelnut Crunch Chocolate Bar,Chocolate Bars,Chocolate bar topped with crunchy hazelnuts,Price on request,sprite:8,Nutty favourite,Yes
+Personalised Floral Chocolate Bars,Chocolate Bars,Custom name bars decorated with handmade floral chocolate details,Price on request,sprite:9,Personalised,Yes
+Chocolate Stick Gift Box,Gift Hampers,Assorted chocolate sticks presented in a gift box,Price on request,sprite:12,Gift favourite,Yes
+Chocolate Stick Gift Box - Mixed Selection,Gift Hampers,A mixed selection of chocolate sticks and filled treats,Price on request,sprite:14,Assorted,Yes
+Nutty Chocolate Gift Box,Gift Hampers,A gift box filled with nut-topped chocolate treats,Price on request,sprite:15,Nutty favourite,Yes
+Chocolate-Dipped Biscuit Treat,Chocolate-Dipped Treats,A biscuit dipped and decorated with chocolate,Price on request,sprite:16,Handmade,Yes
+Assorted Decorated Chocolate Box,Assorted Chocolates,An assorted box of hand-decorated chocolates,Price on request,sprite:17,Assorted,Yes
+Premium Praline Box,Assorted Chocolates,A premium selection of decorated chocolate pralines,Price on request,sprite:19,Premium,Yes

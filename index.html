@@ -21,17 +21,8 @@
 <a class="float-wa hidden" id="floatWa" href="#contact">WhatsApp ↗</a>
 <script>
 const CONFIG={googleSheetCsvUrl:"menu-template.csv",whatsappNumber:"",instagramUrl:"https://www.instagram.com/_sweet_n_simple/"};
-let PHOTO_SPRITE="";
-async function loadPhotoSprite(){
-  try{
-    const parts=await Promise.all(Array.from({length:6},async(_,i)=>{
-      const response=await fetch("photo-sprite-"+i+".txt",{cache:"force-cache"});
-      if(!response.ok)throw new Error("Photo sprite chunk "+i+" unavailable");
-      return (await response.text()).trim();
-    }));
-    PHOTO_SPRITE="data:image/webp;base64,"+parts.join("");
-  }catch(e){console.warn("Photo sprite unavailable",e)}
-}
+const PHOTO_SPRITE="photo-sprite-v2.webp";
+async function loadPhotoSprite(){}
 function setSprite(el,index){if(!PHOTO_SPRITE)return;const n=Math.max(0,Math.min(19,parseInt(index,10)||0)),col=n%4,row=Math.floor(n/4);el.style.backgroundImage=`url("${PHOTO_SPRITE}")`;el.style.backgroundSize="400% 500%";el.style.backgroundPosition=`${col/3*100}% ${row/4*100}%`;el.style.backgroundRepeat="no-repeat"}
 const DEMO=[
 {name:"Personalised Chocolate Bars",category:"Chocolate Bars",description:"A sweet message, name or special detail, crafted just for you.",price:"Price on request",image:"",badge:"Personalised",available:"Yes"},

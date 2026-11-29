@@ -22,7 +22,7 @@
 <script>
 const CONFIG={googleSheetCsvUrl:"menu-template.csv",whatsappNumber:"",instagramUrl:"https://www.instagram.com/_sweet_n_simple/"};
 const IMAGE_BASE="https://raw.githubusercontent.com/sweetnsimpl/sweetnsimple/main/images/";
-const IMAGE_FILES={0:"product-00.webp",1:"product-01.webp",2:"product-02.webp",3:"product-03.webp",4:"product-04.webp",5:"product-05.webp",6:"product-06.webp",7:"product-07.webp",8:"product-06.webp",9:"product-03.webp",10:"product-10.webp",11:"product-11.webp",12:"product-06.webp",13:"product-13.webp",14:"product-11.webp",15:"product-06.webp",16:"product-05.webp",17:"product-06.webp",18:"product-18.webp",19:"product-06.webp"};
+const IMAGE_FILES={0:"product-00.webp",1:"product-01.webp",2:"product-02.webp",3:"product-03.webp",4:"product-04.webp",5:"product-05.webp",6:"product-06.webp",7:"product-07.webp",8:"product-08.webp",9:"product-09.webp",10:"product-10.webp",11:"product-11.webp",12:"product-12.webp",13:"product-13.webp",14:"product-14.webp",15:"product-15.webp",16:"product-16.webp",17:"product-17.webp",18:"product-18.webp",19:"product-19.webp"};
 
 function photoUrl(index){const n=Math.max(0,Math.min(19,parseInt(index,10)||0));return IMAGE_BASE+(IMAGE_FILES[n]||IMAGE_FILES[6])}
 function setSprite(el,index){el.style.backgroundImage=`url("${photoUrl(index)}")`;el.style.backgroundSize="cover";el.style.backgroundPosition="center";el.style.backgroundRepeat="no-repeat"}
